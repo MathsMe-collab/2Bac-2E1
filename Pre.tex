@@ -1,0 +1,147 @@
+\documentclass[10pt, b5paper, twoside]{book} 
+
+% --- Polices type "J'intègre" ---
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{tabularray}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% --- Configuration B5 avec marges optimisées ---
+\usepackage[
+    b5paper, 
+    left=1.5cm,       
+    right=1.5cm,    
+    top=2cm, 
+    bottom=2cm, 
+    marginparwidth=2.5cm, % Réduit pour le B5
+    marginparsep=0.3cm,
+    bindingoffset=0.5cm 
+]{geometry} 
+
+\usepackage{marginnote}
+\usepackage{setspace}
+\usepackage{multicol} 
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{etoolbox}
+\usepackage[most]{tcolorbox}
+
+% --- Couleurs ---
+\definecolor{colorchap1}{RGB}{230, 57, 70}
+\definecolor{colorchap2}{RGB}{69, 123, 157}
+\definecolor{colorchap3}{RGB}{42, 157, 143}
+\definecolor{colorchapdefault}{RGB}{100, 100, 100}
+
+% --- Dessin de l'onglet (Adapté pour B5) ---
+\newcommand{\chapternumberbox}{
+  \begin{tikzpicture}[remember picture, overlay]
+    \node[
+        fill=chapcolor, 
+        text=white, 
+        font=\bfseries\fontsize{20}{25}\selectfont, % Réduit pour B5
+        minimum width=1.2cm,   
+        minimum height=2.5cm,  % Réduit (était 3.5cm)
+        anchor=north east,
+        inner sep=0pt
+    ] at ([yshift={-\value{chapter}*2.5cm}] current page.north east) 
+    {\thechapter};
+  \end{tikzpicture}
+}
+
+% --- Logique de couleur ---
+\newcommand{\updatechapcolor}{
+  \ifcase\value{chapter}%
+    \colorlet{chapcolor}{colorchapdefault}%
+  \or \colorlet{chapcolor}{colorchap1}%
+  \or \colorlet{chapcolor}{colorchap2}%
+  \or \colorlet{chapcolor}{colorchap3}%
+  \else \colorlet{chapcolor}{colorchapdefault}%
+  \fi
+}
+
+% --- Style de page FANCY (Modification ici) ---
+\pagestyle{fancy}
+\fancyhf{}
+% RO = Right Odd (Droite Impaire) -> On met l'onglet
+\fancyhead[RO]{\updatechapcolor\chapternumberbox} 
+% LE = Left Even (Gauche Paire) -> On laisse vide pour ne pas avoir d'onglet à l'intérieur
+\fancyhead[LE]{} 
+
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+% --- Style de page PLAIN (Début de chapitre) ---
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyhead[RO]{\updatechapcolor\chapternumberbox} 
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\setstretch{1.15} 
+\reversemarginpar
+
+% --- TColorBox Devoir & Solution ---
+\newcounter{Dev}
+\DeclareTColorBox{Dev}{ o }{%
+    code={\stepcounter{Dev}},
+    enhanced, breakable,
+    colback=white, colframe=colorchap1,
+    fonttitle=\bfseries, colbacktitle=colorchap1, coltitle=white,
+    attach boxed title to top left={yshift=-2mm, xshift=2mm},
+    title={Devoir~\theDev},
+    IfValueTF={#1}{#1}{} 
+}
+
+\newcounter{SolDev}
+\DeclareTColorBox{SolDev}{ o }{%
+    code={\stepcounter{SolDev}},
+    enhanced, breakable,
+    colback=white, colframe=blue!50,
+    fonttitle=\bfseries, colbacktitle=blue!50, coltitle=white,
+    attach boxed title to top left={yshift=-2mm, xshift=2mm},
+    title={Solution~\theSolDev},
+    IfValueTF={#1}{#1}{} 
+}
+
+% --- Espacement de ligne (Adapté au B5) ---
+% 1.15 ou 1.2 est idéal pour le format B5 académique.
+\setstretch{2} 
+
+\newcommand{\note}[1]{%
+\scriptsize \textcolor{gray}{#1}    
+}
+
+\newcommand{\com}[1]{%
+%\begin{minipage}{0.4\textwidth}
+{\small \text{  #1}}
+%\end{minipage}
+    
+}
+
+\newcommand{\conseils}[1]{%
+    \marginnote{
+        \begin{tcolorbox}[
+            enhanced, 
+            width=\marginparwidth, 
+            colback=white, colframe=cyan,
+            title={Conseils},
+            coltitle=white, colbacktitle=cyan, 
+            fontupper=\tiny, % Réduit pour le B5
+            sharp corners,
+            boxrule=0.5pt
+        ]
+        #1
+        \end{tcolorbox}
+    }
+}
+
+\reversemarginpar
+
+\allowdisplaybreaks
