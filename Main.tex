@@ -1,0 +1,223 @@
+\include{Pre.tex}
+
+
+\begin{document}
+\mathversion{bold}
+
+
+
+\chapter{Nombres Complexes}
+
+
+
+
+\begin{Dev}
+
+\begin{enumerate}
+    \item Déterminer la forme trigonométrique de chacun des nombres complexes suivants : $\alpha \in \left]0 ; \frac{\pi}{2}\right[$.
+    \[ z_1 = \frac{\sqrt{3} + i}{\sqrt{3} - i} \quad ; \quad z_2 = (1 + i\sqrt{3})^{10} \quad ; \quad z_3 = \frac{2 - 2i\sqrt{3}}{\sqrt{3} + i} \]
+    \[ z_4 = -\cos \alpha + i \sin \alpha \quad ; \quad z_5 = 1 + i \tan \alpha \]
+
+    \item Résoudre dans $\mathbb{C}$ les équations suivantes :
+    \[ (\bar{z} + 2i)(z^2 + 1) = 0 \quad ; \quad 2z - 3\bar{z} = -1 + i \]
+
+    \item On pose : $z_1 = 3 - 3i$ ; $z_2 = -\sqrt{3} + i$ ; $Z = -\bar{z}_2 \times z_1^6$
+    \par Déterminer la forme trigonométrique de $Z$.
+
+    \item Dans chacun des cas suivants, déterminer l'ensemble des points $M(z)$ du plan complexe vérifiant la condition donnée :
+   \begin{multicols}{2} \begin{itemize}
+    
+        \item[a)] $|z - 3 + 2i| = 5$
+        \item[b)] $|z + 2 - 7i| = |z - 4 + i|$
+        \item[c)] $|\bar{z} + 4 - i| = |z + 2|$
+        \item[d)] $|iz + 2 - i| = 3$
+        \item[e)] $\dfrac{z - 2i}{z - 3} \in \mathbb{R}$
+        \item[f)] $\dfrac{z - 4 + 2i}{z + 3i} \in i\mathbb{R}$
+    \end{itemize}
+\end{multicols}
+    \item Dans le plan muni d'un repère orthonormé direct $(O; \vec{u}, \vec{v})$, on considère les points $A$, $B$ et $C$ d'affixes respectives : $z_A = 1 + 5i$, $z_B = 1 - i$ et $z_C = 4 + 2i$.
+    \begin{enumerate}
+        \item Calculer $\dfrac{z_C - z_A}{z_C - z_B}$ puis en déduire la nature du triangle $ABC$.
+        \item Déterminer l'affixe du point $I$ milieu de $[AB]$.
+        \item Déterminer l'affixe du point $E$ symétrique de $C$ par rapport au point $I$.
+        \item Soit $F$ le point d'affixe $z_F = 7 + 5i$.
+        \par Montrer que les points $B$, $C$ et $F$ sont alignés.
+    \end{enumerate}
+\end{enumerate}
+\end{Dev}
+
+
+
+
+\begin{SolDev}
+
+
+
+
+\begin{enumerate}
+
+\item ~~ \\
+%Question 1 Bloc 1
+\begin{flalign*}
+z_1  &= \dfrac{\sqrt{3} + i}{\sqrt{3} - i} && 
+ \\
+|\sqrt{3} + i|  &= \sqrt{\sqrt{3}^2 + 1^2} &&  \\
+&=2 && \\
+\sqrt{3} + i  &= 2 \left( \dfrac{\sqrt{3}}{2} + \dfrac{1}{2}i \right) && \\
+ &= 2 \left( \cos \dfrac{\pi}{6} + i \sin \dfrac{\pi}{6} \right) &&\\
+ &= 2e^{i\pi/6} && \\ 
+\end{flalign*}
+
+
+
+\end{enumerate}
+\end{SolDev}
+
+
+
+
+\begin{Dev}
+
+
+\begin{enumerate}
+    \item Résoudre dans $\mathbb{C}^2$ le système suivant :
+    \[
+    \begin{cases}
+    (1+i)z_1 - iz_2 = 1-i \\
+    (3+i)z_1 + (1-i)z_2 = 11+4i
+    \end{cases}
+    \]
+
+    \item Soit les nombres complexes :
+    \[ z = 2(-1+i) \quad \text{et} \quad z' = -2+2i\sqrt{3} \]
+    Écrire sous forme trigonométrique les nombres complexes suivants :
+    \[ z.z' \quad ; \quad \frac{1}{z} \quad ; \quad \frac{z}{z'} \quad ; \quad z^2 \quad ; \quad -\frac{\overline{z}^4}{z'^3} \quad ; \quad z-z' \]
+
+    \item On considère le nombre complexe : $Z = \dfrac{\sqrt{3}+i}{1+i}$.
+    \begin{itemize}
+        \item[] On pose : $z_1 = \sqrt{3}+i$ et $z_2 = 1+i$.
+        \item[a)] Écrire $z_1$ et $z_2$ sous forme trigonométrique.
+        \item[b)] Écrire $Z$ sous forme algébrique.
+        \item[c)] En déduire les valeurs de $\cos\left(\dfrac{\pi}{12}\right)$ et $\sin\left(\dfrac{\pi}{12}\right)$.
+    \end{itemize}
+
+    \item Dans le plan muni d'un repère orthonormé direct $(O;\vec{u};\vec{v})$, on considère les points $A, B$ et $C$ d'affixes respectives : $a = \sqrt{3}-i$, $b = -\sqrt{3}+i$ et $c = 1+i\sqrt{3}$.
+    \begin{itemize}
+        \item[a)] Placer les points $A, B$ et $C$.
+        \item[b)] Écrire sous forme trigonométrique le nombre $\frac{b-c}{a-c}$ et en déduire la nature du triangle $ABC$.
+    \end{itemize}
+
+    \item Dans le plan muni d'un repère orthonormé direct $(O;\vec{u};\vec{v})$, on considère les points $A, B, C$ et $D$ d'affixes respectives : $z_A = 4+i$, $z_B = 1+2i$, $z_C = -2+i$ et $z_D = -4-3i$.
+    \begin{itemize}
+        \item[a)] Calculer les distances $AB$ et $CD$.
+        \item[b)] Montrer que les points $A, B, C$ et $D$ sont cocycliques.
+    \end{itemize}
+\end{enumerate}
+\end{Dev}
+
+
+
+\begin{Dev}
+Le plan complexe est muni d'un repère orthonormé direct $(O;\vec{u};\vec{v})$.
+
+\begin{enumerate}
+    \item Résoudre dans $\mathbb{C}$ l'équation : $z^2 - 2z + 2 = 0$.
+    
+    \item On considère les points $A, B$ et $C$ du plan d'affixes respectives :\\ $z_A = -i\sqrt{3}$, $z_B = 1-i$ et $z_C = 1+i$.
+    \begin{itemize}
+        \item[a)] Écrire $z_A$, $z_B$ et $z_C$ sous forme trigonométrique.
+        \item[b)] Soit $N$ le symétrique du point $A$ par rapport au point $B$. Vérifier que l'affixe du point $N$ est :
+        \[ z_N = 2 + i(\sqrt{3} - 2) \]
+        \item[c)] Soit $R$ la rotation de centre $\Omega$ et d'angle $\frac{\pi}{2}$.
+        
+        Déterminer les affixes des points $E$ et $F$, images respectives des points $A$ et $N$ par la rotation $R$.
+    \end{itemize}
+
+    \item On considère la translation $T$ de vecteur $\vec{u}(2i)$.
+    
+    Déterminer les affixes des points $J$ et $K$, images respectives de $A$ et $N$ par la translation $T$.
+
+    \item 
+    \begin{itemize}
+        \item[a)] Vérifier que le point $C$ est le milieu des segments $[EF]$ et $[JK]$.
+        \item[b)] Montrer que : $\dfrac{z_F - z_C}{z_K - z_C} = i$.
+        \item[c)] Montrer que $EJFK$ est un carré.
+    \end{itemize}
+\end{enumerate}
+
+
+\end{Dev}
+
+%\newpage
+
+\begin{Dev}
+\section*{Partie I :}
+On considère le nombre : $a = 2 + \sqrt{2} + i\sqrt{2}$.
+
+\begin{enumerate}
+    \item Montrer que : $|a| = 2\sqrt{2+\sqrt{2}}$.
+    \item Vérifier que : $a = 2\left(1 + \cos\frac{\pi}{4}\right) + 2i\sin\frac{\pi}{4}$.
+    \item 
+    \begin{itemize}
+        \item[a)] En linéarisant $\cos^2 \theta$, où $\theta$ un nombre réel, montrer que : $1 + \cos(2\theta) = 2\cos^2 \theta$.
+        \item[b)] Montrer que :
+        \[ a = 4\cos^2\left(\frac{\pi}{8}\right) + 4i\cos\left(\frac{\pi}{8}\right) \cdot \sin\left(\frac{\pi}{8}\right) \]
+        (on rappelle que : $\sin(2\theta) = 2\sin\theta \cdot \cos\theta$)
+        \item[c)] Montrer que : $4\cos\frac{\pi}{8} \left( \cos\left(\frac{\pi}{8}\right) + i\sin\left(\frac{\pi}{8}\right) \right)$ est la forme trigonométrique de $a$ puis montrer que :
+        \[ a^4 = \left( 2\sqrt{2+\sqrt{2}} \right)^4 i \]
+    \end{itemize}
+\end{enumerate}
+
+\section*{Partie II :}
+Dans le plan muni d'un repère orthonormé direct $(O;\vec{e}_1;\vec{e}_2)$, on considère les points $\Omega$ et $A$ d'affixes respectives $\omega$ et $a$ où : $\omega = \sqrt{2}$ et $a = 2 + \sqrt{2} + i\sqrt{2}$.
+
+Soit $R$ la rotation de centre $\Omega$ et d'angle $\frac{\pi}{2}$.
+
+\begin{enumerate}
+    \item Montrer que l'affixe $b$ du point $B$ image du point $A$ par $R$ est : $b = 2i$.
+    \item Déterminer l'ensemble des points $M$ d'affixe $z$ tels que : $|z - 2i| = 2$.
+\end{enumerate}
+
+\end{Dev}
+
+
+\chapter{Nombres Complexes}
+
+\begin{Dev}
+
+\begin{enumerate}
+    \item Déterminer la forme trigonométrique de chacun des nombres complexes suivants : $\alpha \in \left]0 ; \frac{\pi}{2}\right[$.
+    \[ z_1 = \frac{\sqrt{3} + i}{\sqrt{3} - i} \quad ; \quad z_2 = (1 + i\sqrt{3})^{10} \quad ; \quad z_3 = \frac{2 - 2i\sqrt{3}}{\sqrt{3} + i} \]
+    \[ z_4 = -\cos \alpha + i \sin \alpha \quad ; \quad z_5 = 1 + i \tan \alpha \]
+
+    \item Résoudre dans $\mathbb{C}$ les équations suivantes :
+    \[ (\bar{z} + 2i)(z^2 + 1) = 0 \quad ; \quad 2z - 3\bar{z} = -1 + i \]
+
+    \item On pose : $z_1 = 3 - 3i$ ; $z_2 = -\sqrt{3} + i$ ; $Z = -\bar{z}_2 \times z_1^6$
+    \par Déterminer la forme trigonométrique de $Z$.
+
+    \item Dans chacun des cas suivants, déterminer l'ensemble des points $M(z)$ du plan complexe vérifiant la condition donnée :
+   \begin{multicols}{2} \begin{itemize}
+    
+        \item[a)] $|z - 3 + 2i| = 5$
+        \item[b)] $|z + 2 - 7i| = |z - 4 + i|$
+        \item[c)] $|\bar{z} + 4 - i| = |z + 2|$
+        \item[d)] $|iz + 2 - i| = 3$
+        \item[e)] $\dfrac{z - 2i}{z - 3} \in \mathbb{R}$
+        \item[f)] $\dfrac{z - 4 + 2i}{z + 3i} \in i\mathbb{R}$
+    \end{itemize}
+\end{multicols}
+    \item Dans le plan muni d'un repère orthonormé direct $(O; \vec{u}, \vec{v})$, on considère les points $A$, $B$ et $C$ d'affixes respectives : $z_A = 1 + 5i$, $z_B = 1 - i$ et $z_C = 4 + 2i$.
+    \begin{enumerate}
+        \item Calculer $\dfrac{z_C - z_A}{z_C - z_B}$ puis en déduire la nature du triangle $ABC$.
+        \item Déterminer l'affixe du point $I$ milieu de $[AB]$.
+        \item Déterminer l'affixe du point $E$ symétrique de $C$ par rapport au point $I$.
+        \item Soit $F$ le point d'affixe $z_F = 7 + 5i$.
+        \par Montrer que les points $B$, $C$ et $F$ sont alignés.
+    \end{enumerate}
+\end{enumerate}
+\end{Dev}
+
+
+
+\end{document}
