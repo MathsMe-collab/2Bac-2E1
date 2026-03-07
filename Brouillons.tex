@@ -1,0 +1,331 @@
+\begin{enumerate}
+\item ~~ \\
+$z_1  = \dfrac{\sqrt{3} + i}{\sqrt{3} - i} \\ ~~ \\ $ 
+\begin{minipage}{0.55\textwidth}
+$
+\begin{array}{ll}
+|\sqrt{3} + i|  &= \sqrt{\sqrt{3}^2 + 1^2}\\
+& = 2 \\ ~~ \\
+\end{array}
+$
+\end{minipage}
+\note{On calcule le module de $ \sqrt{3} + i$ } 
+~~ \\
+\begin{minipage}{0.55\textwidth}
+$\begin{array}{ll}
+\sqrt{3} + i  &= 2 \left( \dfrac{\sqrt{3}}{2} + \dfrac{1}{2}i \right) \\
+ &= 2 \left( \cos \dfrac{\pi}{6} + i \sin \dfrac{\pi}{6} \right) \\
+ &= 2e^{i\pi/6} \\ \\
+\end{array}$
+\end{minipage}
+\note{
+On écrit $ \sqrt{3} + i$  sous la forme exponentielle
+}
+~~ \\
+\begin{minipage}{0.55\textwidth}
+$\begin{array}{ll}
+\sqrt{3} - i  &= \overline{\sqrt{3} + i} \\
+ &= 2 \left( \cos \left( -\dfrac{\pi}{6} \right) + i \sin \left( -\dfrac{\pi}{6} \right) \right) \\
+ &= 2e^{-i\frac{\pi}{6}} \\
+\end{array}$
+\end{minipage}
+\note{
+On déduit la forme exponentielle de $\sqrt{3} - i$ \\
+On rappelle que \\ $arg(\bar{z}) \equiv -arg(a) \left[2 \pi \right]  $
+}
+~~ \\ ~~ \\
+\begin{minipage}{0.55\textwidth}
+$
+\begin{array}{ll}
+z_1  &= \dfrac{2e^{i\pi/6}}{2e^{-i\pi/6}} \\
+ &= e^{i(\pi/6 + \pi/6)} \\
+ &= e^{i\pi/3}
+\end{array}
+$
+\end{minipage}
+\note{
+L'écriture exponentielle rend les calculs plus fluides
+}
+~~\\ ~~ \\
+\begin{minipage}{0.55\textwidth}
+$z_2 = (1 + i\sqrt{3})^{10}$
+\end{minipage}
+\note{
+Pour calculer des puissances élevées, penser à l'écriture exponentielle
+}
+~~ \\ ~~ \\
+$\begin{array}{ll}
+|1 + i\sqrt{3}| &= \sqrt{1^2 + \sqrt{3}^2} = 2 \\
+1 + i\sqrt{3} &= 2 \left( \dfrac{1}{2} + \dfrac{\sqrt{3}}{2}i \right) \\
+&= 2 \left( \cos \dfrac{\pi}{3} + i \sin \dfrac{\pi}{3} \right) \\
+&= 2e^{i\frac{\pi}{3}} \\
+\end{array}$
+
+
+~~ \\ ~~ \\
+$\begin{array}{ll}
+z_2 &= \left( 2e^{i\frac{\pi}{3}} \right)^{10} \\
+&= 2^{10} \times e^{i\frac{\pi}{3} \times 10} \\
+&= 2^{10} \cdot e^{i \left( 4\pi - \frac{2\pi}{3} \right)} \\
+&= 2^{10} \cdot e^{-i\frac{2\pi}{3}} \\
+&= 2^{10} \left( \cos\left(-\frac{2\pi}{3}\right) + i\sin\left(-\frac{2\pi}{3}\right) \right)
+\end{array}$
+~~ \\ ~~ \\ ~~ \\
+$
+\begin{array}{ll}
+z_3 &= \dfrac{2 - 2i\sqrt{3}}{\sqrt{3} + i} \\ \\
+&= \dfrac{2(1 - i\sqrt{3})}{\sqrt{3} + i} \\ \\
+&= \dfrac{2 \overline{(1 + i\sqrt{3})}}{\sqrt{3} + i} \\ \\
+&= \dfrac{2 \cdot 2e^{-i\pi/3}}{2e^{i\pi/6}} \\ \\
+&= 2 e^{i(-\pi/3 - \pi/6)} \\ \\
+&= 2 e^{-i\pi/2} \\ \\
+&= 2 \left( \cos\left(-\dfrac{\pi}{2}\right) + i\sin\left(-\dfrac{\pi}{2}\right) \right) 
+\end{array}
+$
+~~\\ ~~ \\
+\begin{minipage}{0.55\textwidth}
+$\begin{array}{ll}
+z_4 &= -\cos \alpha + i \sin \alpha \\
+&= \cos(\pi - \alpha) + i \sin(\pi - \alpha) \\
+%z_5 &= 1 + i \tan \alpha \\
+%&= 1 + i \cdot \frac{\sin \alpha}{\cos \alpha} \\
+%&= \frac{\cos \alpha}{\cos \alpha} + i \cdot \frac{\sin \alpha}{\cos \alpha} \\
+%&= \frac{1}{\cos \alpha} (\cos \alpha + i \sin \alpha)
+\end{array}$
+\end{minipage}
+\note{
+Une forme trigonométrique ne doit pas avoir de signe $-$ devant le cos ou le sin \\
+Utiliser les formules \\
+$\cos(\pi -x)=-\cos(x) $ \\ $\sin(\pi -x)=\sin(x) $
+}
+\\ ~~ \\
+\begin{minipage}{0.55\textwidth}
+$
+\begin{array}{ll}
+z_5 &= 1 + i \tan \alpha \\ \\
+&= 1 + i \cdot \dfrac{\sin \alpha}{\cos \alpha} \\ \\
+&= \dfrac{\cos \alpha}{\cos \alpha} + i \cdot \dfrac{\sin \alpha}{\cos \alpha} \\ \\
+&= \dfrac{1}{\cos \alpha} (\cos \alpha + i \sin \alpha)
+\end{array}
+$
+\end{minipage}
+\note{
+Le module doit être positif \\ ~~ \\
+Le module de $z_4$ est $\dfrac{1}{\cos \alpha}$ \\ ~~ \\
+comme $ \alpha \in \left]0;\dfrac{\pi}{2} \right[ $ alors $ \dfrac{1}{\cos \alpha} > 0$
+}
+\\ ~~ \\ 
+\begin{minipage}{0.55\textwidth}
+$\begin{array}{ll}
+(\bar{z} + 2i)(z^2 + 1) &= 0 \\
+\bar{z} + 2i = 0 \quad &\text{ou} \quad z^2 + 1 = 0 \\
+\bar{z} = -2i \quad &\text{ou} \quad z^2 = -1 \\
+z = 2i \quad &\text{ou} \quad z = i \quad \text{ou} \quad z = -i \\ \\
+S &= \{-i ; i ; 2i\}
+\end{array}$
+\end{minipage}
+\note{
+On rappelle que \\ $ab=0 \Leftrightarrow a=0 \text{ ou } b=0$ \\
+Penser à isoler l'inconnue $z$ ou $\bar{z}$
+}
+\\ ~~ \\
+\begin{minipage}{0.55\textwidth}
+$(E) : 2z - 3\bar{z} = -1 + i $ 
+\end{minipage}
+\note{
+L'équation contient deux inconnus liées $z$ et $\bar{z}$ \\
+On écrit $z=x+iy$ puis on cherche les valeurs de $x$ et $y$
+}
+~~ \\
+$\begin{array}{ll}
+\text{Posons } z = x + iy \quad &\text{où } (x, y) \in \mathbb{R}^2 \\
+(E) \iff 2(x + iy) - 3(x - iy) &= -1 + i \\
+\iff 2x + 2yi - 3x + 3yi &= -1 + i \\
+\iff (2x - 3x) + (2y + 3y)i &= -1 + i \\
+\iff -x + 5yi &= -1 + i \\
+\iff -x = -1 \quad &\text{et} \quad 5y = 1 \\
+\iff x = 1 \quad &\text{et} \quad y = \frac{1}{5} \\[10pt]
+&S = \left\{ 1 + \frac{1}{5}i \right\}
+\end{array}$
+\item ~~ \\
+\begin{minipage}{0.55\textwidth}
+$
+\begin{array}{r@{\;=\;}l}
+z_1 & 3 - 3i \\
+|z_1| & \sqrt{3^2 + (-3)^2} = 3\sqrt{2} \\
+z_1 & 3\sqrt{2} \left( \dfrac{3}{3\sqrt{2}} - \dfrac{3}{3\sqrt{2}}i \right) \\
+& 3\sqrt{2} \left( \dfrac{\sqrt{2}}{2} - \dfrac{\sqrt{2}}{2}i \right) \\
+& 3\sqrt{2} \left( \cos \dfrac{\pi}{4} - i \sin \dfrac{\pi}{4} \right) \\
+& 3\sqrt{2} \left( \cos\left(-\dfrac{\pi}{4}\right) + i \sin\left(-\dfrac{\pi}{4}\right) \right) \\
+& 3\sqrt{2} e^{-i\dfrac{\pi}{4}}
+\end{array}
+$
+\end{minipage}
+\note{
+On écrit $z_1$ sous la forme exponentielle
+}
+
+
+\vspace{1cm}
+\begin{minipage}{0.55\textwidth}
+% Calcul de z2
+$
+\begin{array}{r@{\;=\;}l}
+z_2 & -\sqrt{3} + i \\
+|z_2| & \sqrt{(-\sqrt{3})^2 + 1^2} = 2 \\
+z_2 & 2 \left( -\dfrac{\sqrt{3}}{2} + \dfrac{1}{2}i \right) \\
+& 2 \left( \cos \dfrac{5\pi}{6} + i \sin \dfrac{5\pi}{6} \right) \\
+& 2e^{i\dfrac{5\pi}{6}}
+\end{array}
+$
+\end{minipage}
+\note{
+On écrit $z_2$ sous la forme exponentielle
+}
+
+\vspace{1cm}
+\begin{minipage}{0.55\textwidth}
+% Calcul de Z
+$
+\begin{array}{r@{\;=\;}l}
+Z & -\overline{z_2} \times z_1^6 \\
+& -\overline{2e^{i\dfrac{5\pi}{6}}} \times \left( 3\sqrt{2} e^{-i\dfrac{\pi}{4}} \right)^6 \\
+& -2e^{-i\dfrac{5\pi}{6}} \times (3\sqrt{2})^6 e^{-i\dfrac{6\pi}{4}} \\
+& -2(3\sqrt{2})^6 e^{-i \left( \dfrac{5\pi}{6} + \dfrac{3\pi}{2} \right)} \\
+& -2(3\sqrt{2})^6 e^{-i\dfrac{14\pi}{6}} \\
+& -2(3\sqrt{2})^6 e^{-i\dfrac{7\pi}{3}} \\
+& -2(3\sqrt{2})^6 e^{-i\dfrac{\pi}{3}} \\
+& 2(3\sqrt{2})^6 e^{i \left( -\dfrac{\pi}{3} + \pi \right)} \\
+& 2(3\sqrt{2})^6 e^{i\dfrac{2\pi}{3}}
+\end{array}
+$
+\end{minipage}
+\note{
+On Déduit la forme exponentielle de $Z$ \\ ~~ \\
+$\frac{7\pi}{3}=2\pi + \frac{\pi}{3} $  \\ ~~ \\
+Attention au signe $-$ devant $ 2(3\sqrt{2})^6$ \\
+~~ \\
+Utiliser la relation $-re^{i\theta}=re^{i(\theta + \pi)} $
+}
+\\
+\item ~~ \\
+$
+\begin{array}{r@{\;\iff\;}l}
+|z - 3 + 2i| = 5 & |z - (3 - 2i)| = 5 \quad : (E)
+\end{array}
+$
+\\
+Soit $A$ le point d'affixe $a = 3 - 2i$. \\
+Alors $(E) \iff |z - a| = 5 \iff AM = 5$ \\
+Donc l'ensemble des points est le cercle de centre $A$ et de rayon 5.
+
+\vspace{1cm}
+
+% Bloc 2 : Médiatrice 1
+$
+\begin{array}{r@{\;\iff\;}l}
+|z + 2 - 7i| = |z - 4 + i| & |z - (-2 + 7i)| = |z - (4 - i)| \quad : (E)
+\end{array}
+$ 
+\\
+Soit $A$ et $B$ les points d'affixes $a = -2 + 7i$ et $b = 4 - i$. \\
+Alors $(E) \iff |z - a| = |z - b| \iff AM = BM$ \\
+Donc l'ensemble des points est la médiatrice du segment $[AB]$.
+
+\vspace{1cm} ~~ \\
+
+% Bloc 3 : Conjugué et Médiatrice
+\begin{minipage}{0.55\textwidth}
+$|\bar{z} + 4 - i| = |z + 2|
+$
+\\
+\end{minipage}
+\note{
+La présence de $\bar{z} $ rend la tache difficile \\
+Pour surmonter cette difficulté on utilise $\overline{\vert z \vert}=
+\vert z \vert $
+}
+~~ \\ ~~ \\
+$
+\begin{array}{r@{\;\iff\;}l}
+|\bar{z} + 4 - i| = |z + 2| & |\overline{\bar{z} + 4 - i}| = |z + 2| \\
+& |z + 4 + i| = |z + 2| \\
+& |z - (-4 - i)| = |z - (-2)| \quad : (E)
+\end{array}
+$
+~~\\ 
+Soit $A$ et $B$ les points d'affixes $a = -4 - i$ et $b = -2$. \\
+Alors $(E) \iff |z - a| = |z - b| \iff AM = BM$ \\
+Donc l'ensemble des points est la médiatrice du segment $[AB]$.
+\vspace{1cm} ~~ \\  ~~ \\
+\begin{minipage}{0.55\textwidth}
+$|iz + 2 - i| = 3$
+\end{minipage}
+\note{
+La présence de $i$ devant $z$ pose une difficulté supplémentaire \\
+}
+
+% Bloc 4 : Cercle avec facteur i
+$
+\begin{array}{r@{\;\iff\;}l}
+|iz + 2 - i| = 3 & \left| i \left( z + \dfrac{2}{i} - 1 \right) \right| = 3 \\
+& |i| \times |z - 2i - 1| = 3 \\
+& |z - (1 + 2i)| = 3 \quad : (E)
+\end{array}
+$
+\note{
+On met $i$ en facteur pour isoler $z$
+}
+\\
+Soit $A$ le point d'affixe $a = 1 + 2i$. \\
+Alors $(E) \iff |z - a| = 3 \iff AM = 3$ \\
+Donc l'ensemble des points est le cercle de centre $A$ et de rayon 3.
+\\ ~~ \\
+\begin{minipage}{0.55\textwidth}
+$\begin{array}{ll}
+\text{Soit } z \neq 3 : \dfrac{z-2i}{z-3} \in \mathbb{R} &\Leftrightarrow \dfrac{z-2i}{z-3} = \overline{\left(\dfrac{z-2i}{z-3}\right)} \\\end{array}$
+\end{minipage}
+\note{On rappelle que \\
+$z \in \mathbb{R} \Leftrightarrow z=\bar{z} $ \\
+$z \in i\mathbb{R} \Leftrightarrow z=-\bar{z}  $
+}
+$\begin{array}{ll}
+&\Leftrightarrow \dfrac{z-2i}{z-3} = \dfrac{\bar{z}+2i}{\bar{z}-3} \\
+&\Leftrightarrow (z-2i)(\bar{z}-3) = (\bar{z}+2i)(z-3) \\
+&\Leftrightarrow z\bar{z} - 3z - 2i\bar{z} + 6i = z\bar{z} - 3\bar{z} + 2iz - 6i \\
+&\Leftrightarrow -3(z-\bar{z}) - 2i(\bar{z}+z) + 12i = 0 \quad (E) \\
+\end{array}$
+
+
+$\begin{array}{ll}
+\text{Posons } z = x + iy \text{ avec } &(x, y) \in \mathbb{R}^2 \\
+(E) &\Leftrightarrow -3(2iy) - 2i(2x) + 12i = 0 \\
+&\Leftrightarrow (-6y - 4x + 12)i = 0 \\
+&\Leftrightarrow -4x - 6y + 12 = 0 \\
+&\Leftrightarrow 2x + 3y - 6 = 0 \\
+\text{Donc l'ensemble des points } &\text{est la droite d'équation } 2x + 3y - 6 = 0
+\end{array}$
+\\ ~~ \\
+%\begin{minipage}{0.55\textwidth}
+$\begin{array}{ll}
+\text{Soit } z \neq -3i : \dfrac{z-4+2i}{z+3i} \in i\mathbb{R} &\Leftrightarrow \dfrac{z-4+2i}{z+3i} = -\overline{\left(\dfrac{z-4+2i}{z+3i}\right)} \\
+&\Leftrightarrow \dfrac{z-4+2i}{z+3i} = -\dfrac{\bar{z}-4-2i}{\bar{z}-3i} \\
+&\Leftrightarrow (z-4+2i)(\bar{z}-3i) = -(\bar{z}-4-2i)(z+3i) \\
+\end{array}
+$
+\\ ~~ \\
+$\begin{array}{ll}
+\Leftrightarrow & z\bar{z} - 3iz - 4\bar{z} + 12i + 2i\bar{z} + 6 + z\bar{z} + 3i\bar{z} - 4z - 12i - 2iz + 6 = 0 \\
+\Leftrightarrow& -5iz + 5i\bar{z} - 4\bar{z} - 4z + 12 = 0 \quad (E) \\
+\end{array} \\
+\begin{array}{ll}
+\text{Posons } z = x + iy \text{ avec } &(x, y) \in \mathbb{R}^2 \\
+(E) &\Leftrightarrow -5i(z-\bar{z}) - 4(z+\bar{z}) + 12 = 0 \\
+&\Leftrightarrow -5i(2iy) - 4(2x) + 12 = 0 \\
+&\Leftrightarrow 10y - 8x + 12 = 0 \\
+&\Leftrightarrow 4x - 5y - 6 = 0 \\
+\text{Donc l'ensemble des points } &\text{est la droite d'équation } 4x - 5y - 6 = 0
+\end{array}
+$
+
+\end{enumerate}

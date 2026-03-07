@@ -1,4 +1,4 @@
-\documentclass[10pt, b5paper, twoside]{book} 
+\documentclass[11pt, b5paper, twoside]{book} 
 
 % --- Polices type "J'intègre" ---
 \usepackage{newtxtext}
@@ -37,6 +37,21 @@
 \definecolor{colorchap2}{RGB}{69, 123, 157}
 \definecolor{colorchap3}{RGB}{42, 157, 143}
 \definecolor{colorchapdefault}{RGB}{100, 100, 100}
+\definecolor{rg}{RGB}{128,0,0}
+
+% Commande pour dessiner le rectangle
+\newcommand{\monRectangleImpair}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    \node [
+        fill=rg,               % Modifiez la couleur ici
+        anchor=south east,      % Point d'ancrage du rectangle (bas-droite)
+        minimum width=2cm,      % Largeur du rectangle
+        minimum height=1cm,     % Hauteur du rectangle
+        xshift=0cm,             % Décalage horizontal (si besoin)
+        yshift=0cm              % Décalage vertical (si besoin)
+    ] at (current page.south east) {}; % Positionné au coin bas-droit de la page
+  \end{tikzpicture}
+}
 
 % --- Dessin de l'onglet (Adapté pour B5) ---
 \newcommand{\chapternumberbox}{
@@ -74,6 +89,14 @@
 \fancyhead[LE]{} 
 
 \fancyfoot[C]{\thepage}
+% Application uniquement aux pages impaires (Odd pages)
+\fancyfoot[OR]{\monRectangleImpair} 
+
+% Optionnel : s'assurer que les pages paires restent propres
+\fancyfoot[ER]{} 
+
+% Pour supprimer la ligne horizontale par défaut de fancyhdr
+\renewcommand{\headrulewidth}{0pt}
 \renewcommand{\headrulewidth}{0pt}
 
 % --- Style de page PLAIN (Début de chapitre) ---
@@ -92,8 +115,8 @@
 \DeclareTColorBox{Dev}{ o }{%
     code={\stepcounter{Dev}},
     enhanced, breakable,
-    colback=white, colframe=colorchap1,
-    fonttitle=\bfseries, colbacktitle=colorchap1, coltitle=white,
+    colback=white, colframe=rg,
+    fonttitle=\bfseries, colbacktitle=rg, coltitle=white,
     attach boxed title to top left={yshift=-2mm, xshift=2mm},
     title={Devoir~\theDev},
     IfValueTF={#1}{#1}{} 
